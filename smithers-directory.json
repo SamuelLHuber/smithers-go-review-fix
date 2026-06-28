@@ -1,0 +1,14 @@
+{
+  "name": "smithers-go-review-fix",
+  "description": "Go code review with surgical fix loop for smithers — one issue per iteration, validated with go test",
+  "workflows": [
+    {
+      "name": "go-review-fix",
+      "entry": "workflows/go-review-fix.tsx",
+      "description": "Reviews Go code and fixes issues one at a time in a loop, validating with go test and go vet after each change.",
+      "tags": ["go", "review", "quality", "fix", "devenv"],
+      "capabilities": ["agent", "shell"],
+      "files": ["prompts/go-review.mdx", "prompts/go-fix.mdx", "agents.ts"]
+    }
+  ]
+}
