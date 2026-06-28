@@ -1,0 +1,23 @@
+# Fix Go Code Issues
+
+You are fixing Go code quality issues identified in a review.
+
+## Rules
+1. Fix ONLY the issues described in the feedback below.
+2. Do NOT change unflagged behavior.
+3. Prefer `edit` over `write`.
+4. Run `gofmt -w` on any changed files.
+5. Run `go test -v ./...` and `go vet ./...` — fix any failures before finishing.
+
+## Testing Guidance
+- `cd src && go test -v ./...`
+- `cd src && go vet ./...`
+
+{props.prompt}
+
+## Required Output
+
+Return ONLY raw JSON:
+```json
+{"summary":"Brief description","filesChanged":["file1.go","file2.go"],"allTestsPassing":true}
+```
