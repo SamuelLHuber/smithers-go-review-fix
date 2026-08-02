@@ -1,4 +1,4 @@
-import { type AgentLike, PiAgent as SmithersPiAgent } from "smithers-orchestrator";
+import { type AgentLike, PiAgent as SmithersPiAgent } from "smthrs";
 
 /**
  * Default agent: PiAgent with optiverse provider (Kimi-K2.6).

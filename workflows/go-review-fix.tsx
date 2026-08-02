@@ -3,8 +3,8 @@
 // smithers-display-name: Go Review Fix
 // smithers-description: Harsh Go code review with devenv-guided surgical fix loop — one issue per iteration.
 // smithers-tags: go, review, quality, devenv, fix
-/** @jsxImportSource smithers-orchestrator */
-import { createSmithers } from "smithers-orchestrator";
+/** @jsxImportSource smthrs */
+import { createSmithers } from "smthrs";
 import { z } from "zod/v4";
 import { execSync } from "node:child_process";
 import { agents } from "../agents";
